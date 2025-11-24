@@ -373,23 +373,27 @@ body {
 
 
   .img-1{
-    background-image: url(img/TheLostFish.jpg);
+    background-image: url(img/piecesofme.jpg);
   }
   .img-2{
-    background-image: url(img/ScottieDog.jpg);
+    background-image: url(img/TheLostFish.jpg);
   }
   .img-3{
-    background-image: url(img/Poster.png);
+    background-image: url(img/ScottieDog.jpg);
   }
   .img-4{
-    background-image: url(img/StillLife.jpg);
+    background-image: url(img/Poster.png);
   }
   .img-5{
-    background-image: url(img/SubwayGarden.jpg);
+    background-image: url(img/StillLife.jpg);
   }
   .img-6{
+    background-image: url(img/SubwayGarden.jpg);
+  }
+  .img-7{
     background-image: url(img/generativeart.jpg);
   }
+  
 
 
   @media(max-width: 1600px){
