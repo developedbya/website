@@ -1,0 +1,64 @@
+
+/* Photography Gallery */
+
+.photo-gallery {
+    width: 85%;
+    margin: 20px auto 70px;
+    columns: 3;
+    column-gap: 20px;
+}
+
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    break-inside: avoid;
+    cursor: pointer;
+}
+
+/* Tablet */
+@media screen and (max-width: 1000px) {
+    .photo-gallery {
+        columns: 2;
+        width: 90%;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    .photo-gallery {
+        columns: 1;
+        width: 90%;
+    }
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}

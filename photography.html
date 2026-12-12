@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo.png">
+    <title>Photography | Audrey Louie</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="transition.css">
+    <link rel="stylesheet" href="photography.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <img class="logo" src="logo.png" alt="Logo"/>
+        </a>
+
+        <nav>
+            <ul class="nav_links">
+                <li><a class="menu" href="index.html">Home</a></li>
+                <li><a class="menu" href="projects.html">Projects</a></li>
+                <li><a class="menu" href="about.html">About</a></li>
+                <li><a class="menu" href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+
+        <script src="script.js"></script>
+    </header>
+
+    <main>
+
+        <h2>Photography</h2>
+
+        <div class="photo-gallery">
+
+            <img src="img/sunset.jpeg" alt="Sunset" onclick="openLightbox(this)">
+            <img src="img/birds.jpeg" alt="Birds" onclick="openLightbox(this)">
+            <img src="img/tn1.JPG" alt="Photography" onclick="openLightbox(this)">
+            <img src="img/geese.jpg" alt="Geese" onclick="openLightbox(this)">
+            <img src="img/fallfolliage.jpeg" alt="Fall Foliage" onclick="openLightbox(this)">
+            <img src="img/butterfly.jpeg" alt="Butterfly" onclick="openLightbox(this)">
+            <img src="img/rainbow.jpeg" alt="Rainbow" onclick="openLightbox(this)">
+            <img src="img/swan.jpg" alt="Swan" onclick="openLightbox(this)">
+            <img src="img/rockefeller.jpeg" alt="Rockefeller Center" onclick="openLightbox(this)">
+            <img src="img/tn2.JPG" alt="Photography" onclick="openLightbox(this)">
+            
+            
+
+        </div>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="close">&times;</span>
+        <img id="lightbox-image" src="" alt="Enlarged photograph">
+    </div>
+
+    <footer>
+        <hr>
+        <br>
+        <i>Copyright &copy; <span id="currentYear">2023</span> by Audrey Louie</i><br>
+    </footer>
+
+    <style>
+        main {
+            animation: transitionIn 1.3s;
+        }
+    </style>
+
+    <script src="copyright.js"></script>
+    <script src="photography.js"></script>
+
+</body>
+</html>
