@@ -388,7 +388,7 @@ header{
 
 @media(max-width: 768px){
     .profile-card {
-        width: calc(100% - 2rem); /* full width minus margin */
+        width: calc(100% - 1rem); /* full width minus margin */
         margin: 1rem; /* margin on all sides */
         box-sizing: border-box; /* ensure padding stays within width */
       }
